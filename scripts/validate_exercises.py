@@ -11,7 +11,7 @@ Solution files:
   <name>.solution.hide.py   replaces <name>.py (exercises with several files)
 
 Usage:
-    pip install pytest==6.2.5 pytest-testdox mock
+    pip install pytest==9.2.0 pytest-testdox==3.1.0 mock
     python scripts/validate_exercises.py [exercise-folder-name ...]
 """
 import os
