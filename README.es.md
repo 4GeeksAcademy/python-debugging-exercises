@@ -1,35 +1,37 @@
 <!-- hide -->
 
-# 🐍 Funciones y refactorización en Python en 4Geeks Academy
+# 🐍 Depuración en Python en 4Geeks Academy
 
-> Por [@ehiber](https://github.com/ehiber) y [otros colaboradores](https://github.com/4GeeksAcademy/python-functions-refactoring-exercises/graphs/contributors) de [4Geeks Academy](https://4geeks.com/)
+> Por [@ehiber](https://github.com/ehiber) y [otros colaboradores](https://github.com/4GeeksAcademy/python-debugging-exercises/graphs/contributors) de [4Geeks Academy](https://4geeks.com/)
 
-_These instructions are also available in [English](https://github.com/4GeeksAcademy/python-functions-refactoring-exercises/blob/main/README.md) :us:_
+_These instructions are also available in [English](https://github.com/4GeeksAcademy/python-debugging-exercises/blob/main/README.md) :us:_
 
 <!-- endhide -->
 
-### 20 ejercicios autocorregidos de Python
+### 8 ejercicios autocorregidos de Python
 
-Escribe funciones reutilizables, encuentra errores de ámbito, elimina código duplicado y organiza tus funciones en módulos.
+Ocho programas que no funcionan. Averigua por qué con el traceback, el depurador y los logs, corrígelos y decide qué errores debe manejar tu código.
 
 ## ¿Qué vas a practicar?
 
 | Ejercicios | Qué practicas |
 | ---------- | ------------- |
-| `001-008` | Escribir una función a partir de su firma y ejemplos |
-| `009-012` | Encontrar y corregir errores de ámbito: variables locales y globales, funciones puras |
-| `013-016` | Refactorizar código duplicado en funciones, con valores por defecto y argumentos por nombre |
-| `017-020` | Mover funciones a módulos e importarlas |
+| `001` | Leer un traceback, de la última línea hacia arriba |
+| `002`, `006` | Bugs sin error: seguir el programa con el depurador |
+| `003-004` | Decidir qué es normal y qué es un error |
+| `005` | Avisos que nadie lee |
+| `007` | Un `except` que esconde demasiado |
+| `008` | Manejar un timeout y registrarlo |
 
-- **Dificultad:** principiante
-- **Duración:** unas 5 horas y media
-- **Antes de empezar:** necesitas variables, condicionales, bucles y las bases de funciones y módulos. No necesitas listas ni diccionarios.
+- **Dificultad:** intermedia
+- **Duración:** unas 4 horas
+- **Antes de empezar:** necesitas funciones, listas, diccionarios, archivos, `async` y `await`, y un primer contacto con `try/except` y `logging`.
 
 <!-- hide -->
 
 ## Instalación en un clic (recomendado)
 
-Abre en [Codespaces](https://codespaces.new/?repo=4GeeksAcademy/python-functions-refactoring-exercises).
+Abre en [Codespaces](https://codespaces.new/?repo=4GeeksAcademy/python-debugging-exercises).
 
 > Cuando VS Code esté abierto, LearnPack debería iniciar automáticamente. Si no ocurre, ejecuta `learnpack start` en la terminal.
 
@@ -47,8 +49,8 @@ pip3 install pytest==9.2.0 pytest-testdox==3.1.0 mock
 3. Clona este repositorio e inicia los ejercicios:
 
 ```bash
-git clone https://github.com/4GeeksAcademy/python-functions-refactoring-exercises.git
-cd python-functions-refactoring-exercises
+git clone https://github.com/4GeeksAcademy/python-debugging-exercises.git
+cd python-debugging-exercises
 learnpack start
 ```
 
@@ -59,17 +61,17 @@ learnpack start
 Cada carpeta de ejercicio contiene:
 
 1. `README.md` / `README.es.md`: las instrucciones (inglés / español).
-2. `app.py`: el archivo inicial donde escribes tu solución.
-3. Otros archivos `.py`, en los ejercicios `017-020`: los módulos que usa `app.py`.
+2. `app.py`: el programa roto. Lo corriges aquí.
+3. `settings.json`, solo en el ejercicio `004`: los datos del programa.
 4. `test.py`: los tests de evaluación automática. No necesitas abrirlo, pero puedes leerlo si te atascas.
 
 Haz clic en **Run** para ejecutar tu `app.py` y en **Test** para evaluarlo.
 
 ## Sigue practicando
 
-- [Master Python: Funciones y números](https://github.com/4GeeksAcademy/master-python-functions-exercises/blob/main/README.es.md): más ejercicios para escribir funciones.
-- [Master Python: Strings y colecciones](https://github.com/4GeeksAcademy/master-python-collections-exercises/blob/main/README.es.md): cuando hayas aprendido listas y diccionarios.
+- [Testing en Python](https://github.com/4GeeksAcademy/python-testing-exercises/blob/main/README.es.md): escribe los tests que encuentran estos bugs antes que tus usuarios.
+- [Programación asíncrona en Python](https://github.com/4GeeksAcademy/python-async-exercises/blob/main/README.es.md): para repasar `await` y los timeouts.
 
 ## Colaboradores
 
-Los ejercicios `001-008` vienen de [Master Python: Funciones y números](https://github.com/4GeeksAcademy/master-python-functions-exercises). Gracias a [Alejandro Sánchez (alesanchezr)](https://github.com/alesanchezr), [Paolo (plucodev)](https://github.com/plucodev), [Marco Gómez (marcogonzalo)](https://github.com/marcogonzalo) y [todos los colaboradores](https://github.com/4GeeksAcademy/python-functions-refactoring-exercises/graphs/contributors). ¿Encontraste un error? [Abre un issue](https://github.com/4GeeksAcademy/python-functions-refactoring-exercises/issues/new).
+Gracias a [todos los colaboradores](https://github.com/4GeeksAcademy/python-debugging-exercises/graphs/contributors). ¿Encontraste un error? [Abre un issue](https://github.com/4GeeksAcademy/python-debugging-exercises/issues/new).
