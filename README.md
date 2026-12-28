@@ -1,35 +1,37 @@
 <!-- hide -->
 
-# 🐍 Python Functions and Refactoring at 4Geeks Academy
+# 🐍 Python Debugging at 4Geeks Academy
 
-> By [@ehiber](https://github.com/ehiber) and [other contributors](https://github.com/4GeeksAcademy/python-functions-refactoring-exercises/graphs/contributors) at [4Geeks Academy](https://4geeks.com/)
+> By [@ehiber](https://github.com/ehiber) and [other contributors](https://github.com/4GeeksAcademy/python-debugging-exercises/graphs/contributors) at [4Geeks Academy](https://4geeks.com/)
 
-_Estas instrucciones también están disponibles en [Español](https://github.com/4GeeksAcademy/python-functions-refactoring-exercises/blob/main/README.es.md) :es:_
+_Estas instrucciones también están disponibles en [Español](https://github.com/4GeeksAcademy/python-debugging-exercises/blob/main/README.es.md) :es:_
 
 <!-- endhide -->
 
-### 20 auto-graded Python exercises
+### 8 auto-graded Python exercises
 
-Write reusable functions, find scope errors, remove duplicated code and organize your functions in modules.
+Eight programs that don't work. Find out why with the traceback, the debugger and the logs, fix them, and decide which errors your code should handle.
 
 ## What will you practice?
 
 | Exercises | What you practice |
 | --------- | ----------------- |
-| `001-008` | Write a function from its signature and examples |
-| `009-012` | Find and fix scope errors: local and global variables, pure functions |
-| `013-016` | Refactor duplicated code into functions, with default values and named arguments |
-| `017-020` | Move functions to modules and import them |
+| `001` | Read a traceback, from the last line up |
+| `002`, `006` | Bugs without an error: follow the program with the debugger |
+| `003-004` | Decide what is normal and what is a mistake |
+| `005` | Warnings that nobody reads |
+| `007` | An `except` that hides too much |
+| `008` | Handle a timeout and log it |
 
-- **Difficulty:** beginner
-- **Duration:** about 5 and a half hours
-- **Before you start:** you need variables, conditionals, loops and the basics of functions and modules. You don't need lists or dictionaries.
+- **Difficulty:** intermediate
+- **Duration:** about 4 hours
+- **Before you start:** you need functions, lists, dictionaries, files, `async` and `await`, and a first look at `try/except` and `logging`.
 
 <!-- hide -->
 
 ## One-click installation (recommended)
 
-Open in [Codespaces](https://codespaces.new/?repo=4GeeksAcademy/python-functions-refactoring-exercises).
+Open in [Codespaces](https://codespaces.new/?repo=4GeeksAcademy/python-debugging-exercises).
 
 > Once VS Code is open, LearnPack should start automatically. If it doesn't, run `learnpack start` in the terminal.
 
@@ -47,8 +49,8 @@ pip3 install pytest==9.2.0 pytest-testdox==3.1.0 mock
 3. Clone this repository and start the exercises:
 
 ```bash
-git clone https://github.com/4GeeksAcademy/python-functions-refactoring-exercises.git
-cd python-functions-refactoring-exercises
+git clone https://github.com/4GeeksAcademy/python-debugging-exercises.git
+cd python-debugging-exercises
 learnpack start
 ```
 
@@ -59,17 +61,17 @@ learnpack start
 Each exercise folder contains:
 
 1. `README.md` / `README.es.md`: the instructions (English / Spanish).
-2. `app.py`: the starter file where you write your solution.
-3. Other `.py` files, in exercises `017-020`: the modules that `app.py` uses.
+2. `app.py`: the broken program. You fix it here.
+3. `settings.json`, only in exercise `004`: the data of the program.
 4. `test.py`: the automatic grading tests. You don't need to open it, but you can read it if you are stuck.
 
 Click **Run** to execute your `app.py` and **Test** to grade it.
 
 ## Keep practicing
 
-- [Master Python: Functions and Numbers](https://github.com/4GeeksAcademy/master-python-functions-exercises/blob/main/README.md): more exercises to write functions.
-- [Master Python: Strings and Collections](https://github.com/4GeeksAcademy/master-python-collections-exercises/blob/main/README.md): when you have learned lists and dictionaries.
+- [Python Testing](https://github.com/4GeeksAcademy/python-testing-exercises/blob/main/README.md): write the tests that find these bugs before your users do.
+- [Python Async Programming](https://github.com/4GeeksAcademy/python-async-exercises/blob/main/README.md): to review `await` and timeouts.
 
 ## Contributors
 
-Exercises `001-008` come from [Master Python: Functions and Numbers](https://github.com/4GeeksAcademy/master-python-functions-exercises). Thanks to [Alejandro Sánchez (alesanchezr)](https://github.com/alesanchezr), [Paolo (plucodev)](https://github.com/plucodev), [Marco Gómez (marcogonzalo)](https://github.com/marcogonzalo) and [every contributor](https://github.com/4GeeksAcademy/python-functions-refactoring-exercises/graphs/contributors). Found a typo or a bug? [Open an issue](https://github.com/4GeeksAcademy/python-functions-refactoring-exercises/issues/new).
+Thanks to [every contributor](https://github.com/4GeeksAcademy/python-debugging-exercises/graphs/contributors). Found a typo or a bug? [Open an issue](https://github.com/4GeeksAcademy/python-debugging-exercises/issues/new).
