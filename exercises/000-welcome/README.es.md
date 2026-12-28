@@ -22,6 +22,6 @@ En este LearnPack vas a escribir funciones, corregir funciones que no funcionan 
 
 > **Ejercicios de refactorización (`013-016`):** el programa inicial ya imprime el resultado correcto. Los tests también comprueban que el código repetido desapareció.
 
-Escribe tú el código, sin IA. Solo necesitas lo que ya aprendiste: variables, condicionales, bucles, funciones y módulos.
+Escribe tú el código. Puedes usar la IA para hacer consultas y para avanzar cuando te atasques, pero no le pidas que escriba el código por ti. Solo necesitas lo que ya aprendiste: variables, condicionales, bucles, funciones y módulos.
 
 Haz clic en **Next →** en la esquina superior derecha cuando quieras empezar.

@@ -35,13 +35,13 @@ Open in [Codespaces](https://codespaces.new/?repo=4GeeksAcademy/python-functions
 
 ## Local installation
 
-1. Make sure you have [Node.js](https://nodejs.org) 18+ and [Python](https://www.python.org) 3.10+ installed.
+1. Make sure you have [Node.js](https://nodejs.org) 18+ and [Python](https://www.python.org) 3.15+ installed.
 
 2. Install LearnPack, the Python plugin and the testing tools:
 
 ```bash
 npm i @learnpack/learnpack -g && learnpack plugins:install @learnpack/python
-pip3 install pytest==6.2.5 pytest-testdox mock
+pip3 install pytest==9.2.0 pytest-testdox==3.1.0 mock
 ```
 
 3. Clone this repository and start the exercises:

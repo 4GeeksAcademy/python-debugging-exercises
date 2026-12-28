@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-23 — Python 3.15
+
+The devcontainer, the workflow and the local installation use Python 3.15, `pytest` 9.2.0 and `pytest-testdox` 3.1.0. The exercises did not change.
+
 ## 2026-12-23 — First version
 
 Exercises `001-008` come from [master-python-functions-exercises](https://github.com/4GeeksAcademy/master-python-functions-exercises), with new numbers. In `002`, the word "tuple" was removed from the instructions, because tuples are taught later. Exercises `009-020` are new.

@@ -22,6 +22,6 @@ In this LearnPack you will write functions, fix functions that don't work, and o
 
 > **Refactoring exercises (`013-016`):** the starter program already prints the right result. The tests also check that the repeated code is gone.
 
-Write the code yourself, without AI. You only need what you have already learned: variables, conditionals, loops, functions and modules.
+Write the code yourself. You can use AI to ask questions and to move forward when you get stuck, but don't ask it to write the code for you. You only need what you have already learned: variables, conditionals, loops, functions and modules.
 
 Click **Next →** in the top right corner when you are ready.
